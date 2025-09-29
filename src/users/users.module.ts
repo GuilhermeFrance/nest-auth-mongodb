@@ -10,7 +10,7 @@ import { AuthModule } from 'src/auth/auth.module';
   imports: [
     MongooseModule.forFeature([
       {
-        name: 'user',
+        name: 'User',
         schema: UserSchema,
       },
     ]),
@@ -18,5 +18,7 @@ import { AuthModule } from 'src/auth/auth.module';
   ],
   controllers: [UsersController],
   providers: [UsersService],
+  exports: [UsersService]
+ 
 })
 export class UsersModule {}
